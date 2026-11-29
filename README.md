@@ -13,7 +13,6 @@
 <br><br>
 
 
-
 A CRISP-DM APP  product on bus-access, metro nand train inequality in São Paulo: IBGE Census 2022 × SPTrans GTFS, sector by sector. Technical project: São Paulo Transit Desert Mapper. .</p>
 
 
@@ -21,16 +20,15 @@ A CRISP-DM APP  product on bus-access, metro nand train inequality in São Paulo
 <!-- ========= START TEASER ========= -->
 
 
-
 <!-- ========= START TEASER ========= -->
 
-###### <p align="center"><em>The map says it's close. The sidewalk disagrees.</em></p>
+###### <p align="center"><em>The universe is yours to explore.</em></p>
 
-###### <p align="center">The distance is measured in a straight line. Real life, not so much...</p>
+###### <p align="center">Endless possibilities, countless destinations, and a whole world waiting out there.</p>
 
-###### <p align="center">Good news! Your bus stop is only 500 meters away.</p>
+###### <p align="center"><em>But first, you'll have to find your way out the door. 🙃</em></p>
 
-###### <p align="center"> <em>Uphill, no sidewalk, and plenty of obstacles. But technically, it's close.</em> 🙃 </p>
+###### <p align="center">One small step. No teleportation required. 🚀</p>
 
 ### <p align="center">⚡</p>
 
