@@ -1,0 +1,276 @@
+<title>FabiWay Teaser</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500&family=Montserrat+Alternates:ital,wght@1,600&family=Nunito:ital,wght@1,700&family=Poppins:ital,wght@1,600&family=Josefin+Sans:ital,wght@1,600&family=Exo+2:ital,wght@1,600&family=Raleway:ital,wght@1,700&display=swap">
+<style>
+/* Layout: one full-bleed night sky; scenes cross-fade in the middle; controls sit in a quiet bottom bar. */
+:root{
+  --bg:#050818; --ink:#EEF2FF; --dim:#A5B4D8; --lime:#C6F432; --verdao:#16A34A; --indigo:#4F46E5; --sky:#38BDF8; --glow:#A5F3FC;
+  --font-display:"Space Grotesk",system-ui,sans-serif; --font-body:"Inter",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);overflow:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;display:block}
+.stage{position:relative;height:100%;display:grid;place-items:center;
+  padding-block:24px 140px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.scene{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;gap:18px;
+  padding-inline:max(24px,env(safe-area-inset-left,0px));opacity:0;pointer-events:none;transition:opacity 1.2s ease}
+.scene.on{opacity:1}
+.line{font-family:var(--font-display);font-weight:500;font-size:clamp(1.5rem,4.6vw,3rem);line-height:1.18;max-width:20ch;margin:0;text-wrap:balance}
+.line.wide{max-width:26ch}
+.sub{font-size:clamp(.95rem,2vw,1.15rem);color:var(--dim);max-width:46ch;margin:0;line-height:1.55;text-wrap:balance}
+.kicker{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sky);margin:0}
+.in{opacity:0;transform:translateY(14px);filter:blur(6px);transition:opacity 1.3s ease,transform 1.3s ease,filter 1.3s ease}
+.on .in{opacity:1;transform:none;filter:none}
+.on .in:nth-child(2){transition-delay:.9s}.on .in:nth-child(3){transition-delay:1.8s}.on .in:nth-child(4){transition-delay:2.7s}
+.glow{max-width:none;white-space:nowrap;font-size:clamp(.72rem,2.7vw,1.35rem)!important;color:transparent;-webkit-background-clip:text;background-clip:text;background-size:250% 100%;
+  background-image:linear-gradient(100deg,#B8C0CC 0%,#F1F5F9 14%,#C6F432 34%,#B5EE1E 52%,#F1F5F9 70%,#B8C0CC 86%,#B8C0CC 100%);
+  filter:drop-shadow(0 0 14px rgba(198,244,50,.35));animation:shine 4.5s linear infinite}
+@keyframes shine{from{background-position:130% 0,0 0}to{background-position:-130% 0,0 0}}
+.big{display:inline-block;font-family:var(--name-font,"Montserrat Alternates"),"Space Grotesk",system-ui,sans-serif;font-weight:600;font-style:italic;font-size:clamp(3rem,12vw,6.8rem);
+  letter-spacing:.005em;line-height:1.15;margin:0;padding-inline:.12em;
+  background-image:linear-gradient(100deg,transparent 38%,rgba(255,255,255,.9) 50%,transparent 62%),linear-gradient(90deg,#6366F1 0%,#38BDF8 45%,#C6F432 100%);
+  background-size:260% 100%,100% 100%;background-repeat:no-repeat;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4.5s linear infinite;
+  filter:drop-shadow(0 0 18px rgba(56,189,248,.35))}
+.ship svg,.fly svg{width:100%;height:auto;display:block}
+.ship.xl{width:min(58vw,36vh,320px)}
+.ship{width:min(46vw,230px);filter:drop-shadow(0 0 22px rgba(56,189,248,.45));animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.fly{position:fixed;left:-20vw;top:62%;width:90px;opacity:0;pointer-events:none}
+.fly.go{animation:cross 9s linear forwards}
+@keyframes cross{0%{opacity:0;transform:translate(0,0) rotate(-8deg)}10%{opacity:1}90%{opacity:1}100%{opacity:0;transform:translate(150vw,-30vh) rotate(-8deg)}}
+.note{flex:0 0 100%;text-align:center;font-size:.65rem;color:var(--dim);opacity:.55}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center;
+  padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  background:linear-gradient(to top,rgba(5,8,24,.92),rgba(5,8,24,0))}
+button,label.btn{font:inherit;font-size:.85rem;color:var(--ink);background:rgba(79,70,229,.22);border:1px solid rgba(165,180,248,.35);
+  border-radius:999px;padding:8px 16px;cursor:pointer;min-height:38px;display:inline-flex;align-items:center}
+button:hover,label.btn:hover{background:rgba(79,70,229,.42)}
+button:focus-visible,label.btn:focus-within{outline:2px solid var(--glow);outline-offset:2px}
+input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.music{background:linear-gradient(90deg,#2563EB,#4F46E5);border-color:rgba(165,180,248,.5);font-weight:500;transition:background .35s,color .35s,box-shadow .35s}
+.music:hover{background:linear-gradient(90deg,#3B82F6,#6366F1)}
+button.on,button.on:hover,button:active,button.flash,button.flash:hover{background:#C6F432!important;color:#0B1200!important;border-color:#C6F432!important;box-shadow:0 0 18px rgba(198,244,50,.55)}
+.prog{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#818CF8,#38BDF8);transition:width .4s linear}
+.start{position:absolute;inset:0;z-index:5;display:grid;place-content:center;justify-items:center;gap:16px;background:var(--bg);text-align:center;
+  padding-inline:max(24px,env(safe-area-inset-left,0px))}
+.start[hidden]{display:none!important}
+.start button{font-size:1rem;padding:12px 28px;background:linear-gradient(90deg,#4F46E5,#2563EB);border-color:transparent}
+</style>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="prog" id="prog"></div>
+<div class="fly" id="fly" data-ship aria-hidden="true"></div>
+
+<main class="stage" id="stage" aria-live="polite">
+  <section class="start" id="start">
+    <div class="ship" data-ship aria-hidden="true"></div>
+    <h1 class="big" id="t-name">FabiWay</h1>
+    <p class="sub glow" id="t-tag">because the sky is the limit. and we are all one!</p>
+    <button id="go" class="music" type="button">Play music</button>
+    <p class="sub" id="t-hint" style="font-size:.8rem">Sound is optional: you can add your own music file below the screen.</p>
+  </section>
+</main>
+
+<div class="bar">
+  <div class="note" id="note"></div>
+  <button id="pause" type="button">Pause</button>
+  <button id="replay" type="button">Replay</button>
+  <button id="music" class="music" type="button">Play music</button>
+  <button id="font" type="button">Aa</button>
+  <button id="lang" type="button">PT</button>
+</div>
+<input id="song" type="file" accept="audio/*">
+<audio id="aud" loop preload="auto"></audio>
+
+
+<script>
+const SHIP=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" aria-hidden="true">
+
+<defs>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E1B4B"/><stop offset=".2" stop-color="#272A6B"/><stop offset=".45" stop-color="#3730A3"/><stop offset=".65" stop-color="#4F46E5"/><stop offset=".75" stop-color="#3B6FE0"/><stop offset=".82" stop-color="#3B82F6"/><stop offset=".88" stop-color="#38A3F8"/><stop offset=".93" stop-color="#38BDF8"/><stop offset=".97" stop-color="#67D4FB"/><stop offset="1" stop-color="#A5F3FC"/></linearGradient>
+<radialGradient id="bg" cx=".5" cy=".4" r=".9"><stop offset="0" stop-color="#0A1030"/><stop offset="1" stop-color="#050818"/></radialGradient>
+<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset=".5" stop-color="#CBD5E1"/><stop offset="1" stop-color="#475569"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset=".35" stop-color="#1E3A4C"/><stop offset="1" stop-color="#0B1E2A"/></linearGradient>
+<linearGradient id="beamg" gradientUnits="userSpaceOnUse" x1="222" y1="0" x2="580" y2="0"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".75"/><stop offset=".45" stop-color="#FFF3C4" stop-opacity=".28"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></linearGradient>
+<linearGradient id="beamv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".85"/><stop offset=".6" stop-color="#FFF3C4" stop-opacity=".25"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".55"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></radialGradient>
+<linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6C8"/><stop offset=".5" stop-color="#FFB020"/><stop offset="1" stop-color="#FF2500" stop-opacity="0"/></linearGradient>
+<filter id="blur" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="6"/></filter>
+<style>
+@keyframes lit{0%,8%{opacity:0}28%,72%{opacity:1}92%,100%{opacity:0}}
+@keyframes sway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+@keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes sweep{0%{transform:translateX(-300px)}70%,100%{transform:translateX(700px)}}
+@keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes lunge{0%,100%{transform:translateX(0)}30%,72%{transform:translateX(5px)}}
+@keyframes tilt{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(-6deg)}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes flicker{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.35)}}
+.lit{animation:lit 6s ease-in-out infinite}
+.sway{transform-origin:222px 66px;animation:sway 3s ease-in-out infinite}
+.l1{animation:blink 1.2s ease-in-out infinite}
+.l2{animation:blink 1.2s ease-in-out .3s infinite}
+.l3{animation:blink 1.2s ease-in-out .6s infinite}
+.l4{animation:blink 1.2s ease-in-out .9s infinite}
+.sw{transform:translateX(-300px);animation:sweep 6s ease-in-out infinite}
+.hov{animation:hover 2.4s ease-in-out infinite}
+.lunge{animation:lunge 6s ease-in-out infinite}
+.tilt{transform-box:fill-box;transform-origin:center;animation:tilt 4s ease-in-out infinite}
+.tw1{animation:twinkle 2.6s ease-in-out infinite}
+.tw2{animation:twinkle 2.6s ease-in-out .9s infinite}
+.tw3{animation:twinkle 2.6s ease-in-out 1.7s infinite}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+.fl{transform-box:fill-box;transform-origin:top center;animation:flicker .35s ease-in-out infinite}
+</style>
+</defs>
+
+
+<circle class="tw1" cx="24" cy="30" r="1.6" fill="#fff"/><circle class="tw2" cx="136" cy="24" r="1.4" fill="#fff"/>
+<circle class="tw3" cx="20" cy="116" r="1.3" fill="#fff"/><circle class="tw1" cx="140" cy="108" r="1.6" fill="#fff"/>
+<circle class="tw2" cx="120" cy="140" r="1.1" fill="#fff"/><circle class="tw3" cx="44" cy="144" r="1.2" fill="#fff"/>
+<g class="lit"><ellipse cx="80" cy="100" rx="64" ry="46" fill="url(#halo)"/></g>
+<g class="lit"><path d="M62 62 L98 62 L126 146 L34 146 Z" fill="url(#beamv)"/></g>
+<g class="tilt"><g transform="translate(25 36)"><g class="hov">
+  <path d="M35 22Q35 0 55 0Q75 0 75 22Z" fill="url(#glass)"/>
+  <path d="M41 16Q42 5 52 2.5" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M0 30Q10 21 32 20H78Q100 21 110 30Q100 40 78 41H32Q10 40 0 30Z" fill="url(#hull)"/>
+  <path d="M6 30Q55 37 104 30" fill="none" stroke="#4F46E5" stroke-width="2.6"/>
+  <circle class="l1" cx="20" cy="34.5" r="2.3" fill="#FFF6C8"/>
+  <circle class="l2" cx="40" cy="37" r="2.3" fill="#FFF6C8"/>
+  <circle class="l3" cx="70" cy="37" r="2.3" fill="#FFF6C8"/>
+  <circle class="l4" cx="90" cy="34.5" r="2.3" fill="#FFF6C8"/>
+  <ellipse class="pulse" cx="55" cy="43" rx="13" ry="3" fill="#4F46E5" opacity=".8"/>
+  <circle cx="109" cy="30" r="3" fill="#FFF6C8"/>
+  <rect x="0" y="28" width="3" height="5" rx="1" fill="#FF2500"/>
+</g></g></g>
+<path d="M44 154H116" stroke="url(#line)" stroke-width="2" stroke-linecap="round"/>
+</svg>`;
+function fillShips(){document.querySelectorAll('[data-ship]').forEach(n=>{if(!n.firstChild)n.innerHTML=SHIP})}
+const T={
+ en:{playMusic:"Play music",musicOn:"Music on",pause:"Pause",resume:"Resume",replay:"Replay",
+  hint:"Choose your music file when asked. The story plays with or without it.",
+  note:"Prototype. Not validated with users. Visual story, not a result of the analysis.",
+  tag:"because the sky is the limit. and we are all one!",
+  scenes:[
+   {k:"",l:["Our time here is brief."]},
+   {k:"",l:["But we are made of something much larger."]},
+   {k:"Our purpose",l:["To make our shadow a little brighter,","and leave the planet a little better for those who come next."],wide:1},
+   {k:"Before the stars",l:["Before we look at the stars, everyone should be able to leave home."],wide:1},
+   {k:"São Paulo",l:["A technical project measures how far people live from a stop.","FabiWay is the prototype that reads it."],sub:1},
+   {k:"",l:["One People.","One World.","One Spirit."]},
+   {k:"The next step",l:["From Homo sapiens to Homo galacticus."],wide:1},
+   {ship:1,big:"FabiWay",glow:1,l:["because the sky is the limit. and we are all one!"]}
+  ]},
+ pt:{playMusic:"Tocar música",musicOn:"Música ligada",pause:"Pausar",resume:"Continuar",replay:"Repetir",
+  hint:"Escolha o seu arquivo de música quando pedir. A história roda com ou sem ele.",
+  note:"Protótipo. Sem validação com usuários. História visual, não é resultado da análise.",
+  tag:"porque o céu é o limite. e somos todos um!",
+  scenes:[
+   {k:"",l:["Nosso tempo aqui é breve."]},
+   {k:"",l:["Mas somos feitos de algo muito maior."]},
+   {k:"Nosso propósito",l:["Tornar a nossa sombra um pouco mais iluminada","e deixar o planeta um pouco melhor para quem vem depois."],wide:1},
+   {k:"Antes das estrelas",l:["Antes de olhar para as estrelas, todas as pessoas deveriam conseguir sair de casa."],wide:1},
+   {k:"São Paulo",l:["Um projeto técnico mede a que distância as pessoas vivem de uma parada.","O FabiWay é o protótipo que lê esse resultado."],sub:1},
+   {k:"",l:["Um Povo.","Um Mundo.","Um Espírito."]},
+   {k:"O próximo passo",l:["Do Homo sapiens ao Homo galacticus."],wide:1},
+   {ship:1,big:"FabiWay",glow:1,l:["porque o céu é o limite. e somos todos um!"]}
+  ]}
+};
+const DUR=[5200,5200,8200,6800,8200,7600,6200,9000];
+let lang="en",idx=-1,timer=null,paused=false,elapsed=0,startedAt=0,remain=0;
+const $=id=>document.getElementById(id), stage=$("stage");
+
+function build(){
+  stage.querySelectorAll(".scene").forEach(n=>n.remove());
+  T[lang].scenes.forEach(s=>{
+    const sec=document.createElement("section");sec.className="scene";
+    let h="";
+    if(s.ship)h+='<div class="ship xl in" data-ship aria-hidden="true"></div>';
+    if(s.k)h+='<p class="kicker in">'+s.k+'</p>';
+    if(s.big)h+='<h2 class="big in">'+s.big+'</h2>';
+    s.l.forEach(x=>{h+='<p class="'+(s.sub&&s.l.indexOf(x)>0?"sub":"line")+(s.wide?" wide":"")+(s.glow?" glow":"")+' in">'+x+'</p>'});
+    sec.innerHTML=h;stage.appendChild(sec);
+  });
+}
+function show(i){
+  const sc=stage.querySelectorAll(".scene");
+  sc.forEach((n,j)=>n.classList.toggle("on",j===i));
+  idx=i;$("prog").style.width=((i+1)/sc.length*100)+"%";
+  if(i===sc.length-1){const f=$("fly");f.classList.remove("go");void f.getBoundingClientRect();f.classList.add("go")}
+}
+function schedule(ms){
+  clearTimeout(timer);startedAt=Date.now();remain=ms;
+  timer=setTimeout(()=>{ if(idx<DUR.length-1){show(idx+1);schedule(DUR[idx])} else {$("replay").focus()} },ms);
+}
+let musicOn=false;
+function setMusic(on){
+  musicOn=on;
+  ["go","music"].forEach(id=>{$(id).classList.toggle("on",on);$(id).textContent=on?T[lang].musicOn:T[lang].playMusic});
+}
+function startMusic(){
+  const a=$("aud");
+  if(a.src){a.play().then(()=>setMusic(true)).catch(()=>{})}
+  else{a.src="../assets/audio/interstellar-deep-house.mp3";a.volume=.6;
+    a.play().then(()=>setMusic(true)).catch(()=>{a.removeAttribute("src");a.load();$("song").click()})}
+}
+function play(){ $("start").hidden=true;paused=false;$("pause").textContent=T[lang].pause;show(0);schedule(DUR[0]);
+  if(musicOn){const a=$("aud");a.currentTime=0;a.play().catch(()=>{})} }
+$("go").onclick=()=>{startMusic();play()};
+$("replay").onclick=play;
+$("pause").onclick=()=>{
+  const a=$("aud");
+  if(!paused){paused=true;clearTimeout(timer);remain-=Date.now()-startedAt;a.pause();$("pause").textContent=T[lang].resume;$("pause").classList.add("on")}
+  else{paused=false;if(musicOn)a.play().catch(()=>{});schedule(Math.max(remain,300));$("pause").textContent=T[lang].pause;$("pause").classList.remove("on")}
+};
+const FONTS=[["Montserrat Alternates","'Montserrat Alternates'",600],["Nunito","'Nunito'",700],["Poppins","'Poppins'",600],["Josefin Sans","'Josefin Sans'",600],["Exo 2","'Exo 2'",600],["Raleway","'Raleway'",700]];
+let fi=0;
+function setFont(i){fi=i;const f=FONTS[i];
+  document.documentElement.style.setProperty("--name-font",f[1]);
+  document.querySelectorAll(".big").forEach(n=>{n.style.fontStyle="italic";n.style.fontWeight=String(f[2])});
+  $("font").textContent="Aa "+f[0]}
+$("font").onclick=()=>setFont((fi+1)%FONTS.length);
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(b){b.classList.add("flash");setTimeout(()=>b.classList.remove("flash"),650)}});
+$("music").onclick=()=>{
+  if(musicOn){$("aud").pause();setMusic(false)}else startMusic();
+};
+$("song").onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  const a=$("aud");a.src=URL.createObjectURL(f);a.volume=.6;
+  a.play().then(()=>setMusic(true)).catch(()=>{});
+};
+function applyLang(){
+  const t=T[lang];
+  $("t-hint").textContent=t.hint;$("t-tag").textContent=t.tag;$("note").textContent=t.note;
+  $("replay").textContent=t.replay;$("lang").textContent=lang==="en"?"PT":"EN";
+  $("pause").textContent=paused?t.resume:t.pause;setMusic(musicOn);
+  document.documentElement.lang=lang==="en"?"en":"pt-BR";
+  build();fillShips();setFont(fi);if(idx>=0)stage.querySelectorAll(".scene")[idx].classList.add("on");
+}
+$("lang").onclick=()=>{lang=lang==="en"?"pt":"en";applyLang()};
+applyLang();fillShips();setFont(0);
+
+/* starfield */
+const cv=$("sky"),cx=cv.getContext("2d");let W,H,stars=[],shoot=null;
+function size(){const d=window.devicePixelRatio||1;W=cv.width=innerWidth*d;H=cv.height=innerHeight*d;
+  stars=Array.from({length:Math.round(innerWidth*innerHeight/5200)},()=>({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*1.4+.3)*d,p:Math.random()*6.28,s:.3+Math.random()*1.2,v:(.02+Math.random()*.06)*d}))}
+addEventListener("resize",size);size();
+function frame(t){
+  cx.clearRect(0,0,W,H);
+  const g=cx.createRadialGradient(W*.5,H*1.1,0,W*.5,H*1.1,H*1.2);g.addColorStop(0,"rgba(79,70,229,.30)");g.addColorStop(.5,"rgba(30,27,75,.18)");g.addColorStop(1,"rgba(5,8,24,0)");
+  cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  for(const s of stars){s.y-=s.v;if(s.y<0){s.y=H;s.x=Math.random()*W}
+    const a=.35+.65*Math.abs(Math.sin(t/1000*s.s+s.p));cx.fillStyle="rgba(226,232,255,"+a.toFixed(3)+")";cx.beginPath();cx.arc(s.x,s.y,s.r,0,6.283);cx.fill()}
+  if(!shoot&&Math.random()<.004)shoot={x:Math.random()*W*.8,y:Math.random()*H*.4,l:0};
+  if(shoot){shoot.l+=14;const d=window.devicePixelRatio||1;cx.strokeStyle="rgba(165,243,252,.8)";cx.lineWidth=1.5*d;cx.beginPath();
+    cx.moveTo(shoot.x+shoot.l,shoot.y+shoot.l*.5);cx.lineTo(shoot.x+shoot.l-90*d,shoot.y+(shoot.l-90*d)*.5);cx.stroke();if(shoot.l>W*.5)shoot=null}
+  requestAnimationFrame(frame)
+}
+requestAnimationFrame(frame);
+</script>
