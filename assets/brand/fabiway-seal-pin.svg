@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="FabiWay App seal: start at your door, the sky is the limit">
+<title>FabiWay App seal: start at your door, the sky is the limit</title>
+<defs>
+<radialGradient id="disc" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#1B2C7A"/><stop offset="1" stop-color="#0A1240"/></radialGradient>
+<linearGradient id="pin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+<clipPath id="in"><circle cx="200" cy="200" r="132"/></clipPath>
+<style>text{font-family:"Arial Black","Helvetica Neue",Arial,sans-serif;font-weight:900;letter-spacing:.5px}
+@keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}.tw{animation:tw 2.6s ease-in-out infinite}</style>
+</defs>
+<circle cx="200" cy="200" r="197" fill="#050818"/>
+<circle cx="200" cy="200" r="192" fill="#0B1A5C" stroke="#2F7DF0" stroke-width="5"/>
+<circle cx="200" cy="200" r="143" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="200" cy="200" r="137" fill="none" stroke="#2F7DF0" stroke-width="4"/>
+<circle cx="200" cy="200" r="132" fill="url(#disc)"/>
+<text transform="translate(89.41 98.66) rotate(-47.50)" text-anchor="middle" font-size="31" fill="#fff">F</text>
+<text transform="translate(107.65 81.80) rotate(-38.00)" text-anchor="middle" font-size="31" fill="#fff">A</text>
+<text transform="translate(128.43 68.18) rotate(-28.50)" text-anchor="middle" font-size="31" fill="#fff">B</text>
+<text transform="translate(151.16 58.17) rotate(-19.00)" text-anchor="middle" font-size="31" fill="#fff">I</text>
+<text transform="translate(175.24 52.06) rotate(-9.50)" text-anchor="middle" font-size="31" fill="#fff">W</text>
+<text transform="translate(200.00 50.00) rotate(0.00)" text-anchor="middle" font-size="31" fill="#fff">A</text>
+<text transform="translate(224.76 52.06) rotate(9.50)" text-anchor="middle" font-size="31" fill="#fff">Y</text>
+<text transform="translate(271.57 68.18) rotate(28.50)" text-anchor="middle" font-size="31" fill="#fff">A</text>
+<text transform="translate(292.35 81.80) rotate(38.00)" text-anchor="middle" font-size="31" fill="#fff">P</text>
+<text transform="translate(310.59 98.66) rotate(47.50)" text-anchor="middle" font-size="31" fill="#fff">P</text>
+<text transform="translate(30.82 248.51) rotate(74.00)" text-anchor="middle" font-size="15.5" fill="#fff">S</text>
+<text transform="translate(34.30 259.33) rotate(70.30)" text-anchor="middle" font-size="15.5" fill="#fff">T</text>
+<text transform="translate(38.48 269.90) rotate(66.60)" text-anchor="middle" font-size="15.5" fill="#fff">A</text>
+<text transform="translate(43.32 280.18) rotate(62.90)" text-anchor="middle" font-size="15.5" fill="#fff">R</text>
+<text transform="translate(48.82 290.12) rotate(59.20)" text-anchor="middle" font-size="15.5" fill="#fff">T</text>
+<text transform="translate(61.69 308.84) rotate(51.80)" text-anchor="middle" font-size="15.5" fill="#fff">A</text>
+<text transform="translate(69.00 317.54) rotate(48.10)" text-anchor="middle" font-size="15.5" fill="#fff">T</text>
+<text transform="translate(85.23 333.43) rotate(40.70)" text-anchor="middle" font-size="15.5" fill="#fff">Y</text>
+<text transform="translate(94.08 340.56) rotate(37.00)" text-anchor="middle" font-size="15.5" fill="#fff">O</text>
+<text transform="translate(103.37 347.10) rotate(33.30)" text-anchor="middle" font-size="15.5" fill="#fff">U</text>
+<text transform="translate(113.07 353.03) rotate(29.60)" text-anchor="middle" font-size="15.5" fill="#fff">R</text>
+<text transform="translate(133.50 362.95) rotate(22.20)" text-anchor="middle" font-size="15.5" fill="#fff">D</text>
+<text transform="translate(144.15 366.90) rotate(18.50)" text-anchor="middle" font-size="15.5" fill="#fff">O</text>
+<text transform="translate(155.04 370.16) rotate(14.80)" text-anchor="middle" font-size="15.5" fill="#fff">O</text>
+<text transform="translate(166.12 372.71) rotate(11.10)" text-anchor="middle" font-size="15.5" fill="#fff">R</text>
+<text transform="translate(177.33 374.53) rotate(7.40)" text-anchor="middle" font-size="15.5" fill="#fff">.</text>
+<text transform="translate(200.00 376.00) rotate(-0.00)" text-anchor="middle" font-size="15.5" fill="#fff">T</text>
+<text transform="translate(211.36 375.63) rotate(-3.70)" text-anchor="middle" font-size="15.5" fill="#fff">H</text>
+<text transform="translate(222.67 374.53) rotate(-7.40)" text-anchor="middle" font-size="15.5" fill="#fff">E</text>
+<text transform="translate(244.96 370.16) rotate(-14.80)" text-anchor="middle" font-size="15.5" fill="#fff">S</text>
+<text transform="translate(255.85 366.90) rotate(-18.50)" text-anchor="middle" font-size="15.5" fill="#fff">K</text>
+<text transform="translate(266.50 362.95) rotate(-22.20)" text-anchor="middle" font-size="15.5" fill="#fff">Y</text>
+<text transform="translate(286.93 353.03) rotate(-29.60)" text-anchor="middle" font-size="15.5" fill="#fff">I</text>
+<text transform="translate(296.63 347.10) rotate(-33.30)" text-anchor="middle" font-size="15.5" fill="#fff">S</text>
+<text transform="translate(314.77 333.43) rotate(-40.70)" text-anchor="middle" font-size="15.5" fill="#fff">T</text>
+<text transform="translate(323.14 325.75) rotate(-44.40)" text-anchor="middle" font-size="15.5" fill="#fff">H</text>
+<text transform="translate(331.00 317.54) rotate(-48.10)" text-anchor="middle" font-size="15.5" fill="#fff">E</text>
+<text transform="translate(345.05 299.69) rotate(-55.50)" text-anchor="middle" font-size="15.5" fill="#fff">L</text>
+<text transform="translate(351.18 290.12) rotate(-59.20)" text-anchor="middle" font-size="15.5" fill="#fff">I</text>
+<text transform="translate(356.68 280.18) rotate(-62.90)" text-anchor="middle" font-size="15.5" fill="#fff">M</text>
+<text transform="translate(361.52 269.90) rotate(-66.60)" text-anchor="middle" font-size="15.5" fill="#fff">I</text>
+<text transform="translate(365.70 259.33) rotate(-70.30)" text-anchor="middle" font-size="15.5" fill="#fff">T</text>
+<text transform="translate(369.18 248.51) rotate(-74.00)" text-anchor="middle" font-size="15.5" fill="#fff">.</text>
+<path d="M26 193 L27.54 198.46 L33 200 L27.54 201.54 L26 207 L24.46 201.54 L19 200 L24.46 198.46Z" fill="#fff" opacity="1"/><path d="M374 193 L375.54 198.46 L381 200 L375.54 201.54 L374 207 L372.46 201.54 L367 200 L372.46 198.46Z" fill="#fff" opacity="1"/>
+<g clip-path="url(#in)">
+<circle cx="100" cy="110" r="2.4" fill="#fff" opacity=".85"/><circle cx="128" cy="92" r="1.8" fill="#fff" opacity=".85"/><circle cx="290" cy="100" r="2.2" fill="#fff" opacity=".85"/><circle cx="312" cy="128" r="1.6" fill="#fff" opacity=".85"/><circle cx="88" cy="196" r="1.6" fill="#fff" opacity=".85"/><circle cx="318" cy="210" r="2" fill="#fff" opacity=".85"/><circle cx="110" cy="262" r="2.2" fill="#fff" opacity=".85"/><circle cx="300" cy="272" r="1.8" fill="#fff" opacity=".85"/><circle cx="232" cy="96" r="1.4" fill="#fff" opacity=".85"/><circle cx="150" cy="300" r="1.6" fill="#fff" opacity=".85"/><circle cx="262" cy="300" r="2" fill="#fff" opacity=".85"/><circle cx="76" cy="150" r="1.4" fill="#fff" opacity=".85"/>
+<g class="tw"><path d="M112 141 L115.74 154.26 L129 158 L115.74 161.74 L112 175 L108.26 161.74 L95 158 L108.26 154.26Z" fill="#fff" opacity="1"/></g><g class="tw"><path d="M302 146 L306.84 163.16 L324 168 L306.84 172.84 L302 190 L297.16 172.84 L280 168 L297.16 163.16Z" fill="#fff" opacity="1"/></g><g class="tw"><path d="M128 275 L130.42 283.58 L139 286 L130.42 288.42 L128 297 L125.58 288.42 L117 286 L125.58 283.58Z" fill="#fff" opacity="1"/></g><g class="tw"><path d="M262 82 L264.2 89.8 L272 92 L264.2 94.2 L262 102 L259.8 94.2 L252 92 L259.8 89.8Z" fill="#fff" opacity="1"/></g>
+<g transform="rotate(-18 200 214)"><ellipse cx="200" cy="214" rx="108" ry="27" fill="none" stroke="#C2410C" stroke-width="6"/></g>
+<path d="M116 304 Q150 274 192 262" fill="none" stroke="#C6F432" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<circle cx="116" cy="304" r="5" fill="#C6F432"/>
+<path d="M200 118 C167 118 148 143 148 170 C148 206 200 266 200 266 C200 266 252 206 252 170 C252 143 233 118 200 118Z" fill="url(#pin)" stroke="#fff" stroke-width="3.5"/>
+<circle cx="200" cy="170" r="19" fill="#0A1240"/>
+<path d="M200 156 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#fff"/>
+<g transform="rotate(-18 200 214)"><path d="M92 214 A108 27 0 0 0 308 214" fill="none" stroke="#C2410C" stroke-width="6"/></g>
+</g>
+</svg>
