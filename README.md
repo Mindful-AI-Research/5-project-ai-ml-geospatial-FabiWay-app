@@ -2,12 +2,12 @@
 
 ##### \[[🇧🇷 Português](README.pt-BR.md)\] \[[🇬🇧 English](README.md)\]
 
-<br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>
 
 
 <p align="center"><img src="assets/brand/fabiway-seal-indigo.svg" alt="FabiWay seal" width="260"></p>
 
-<br><br><br>
+<br>
 
 <p align="center"><img src="assets/brand/title-fabiway-indigo.svg" alt="FabiWay" width="720"></p>
 
