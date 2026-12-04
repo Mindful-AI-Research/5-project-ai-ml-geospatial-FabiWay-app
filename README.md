@@ -22,17 +22,11 @@
 
 <p align="center"><img src="assets/brand/divider.svg" alt="" width="640"></p>
 
-
 <br><br>
-
-
 <!-- ======================================= Start Title ======================================= -->
 
 
-
-
 <!-- ========= START TEASER ========= -->
-
 ###### <p align="center"><em>The map says it's close. The sidewalk disagrees.</em></p>
 
 ###### <p align="center">The distance is measured in a straight line. Real life, not so much...</p>
@@ -43,14 +37,20 @@
 
 ### <p align="center">⚡</p>
 
-<br>
+<br><br>
 
-#
+<p align="center"><img src="assets/brand/divider.svg" alt="" width="640"></p>
 
 <br><br>
 <!-- ========= END TEASER ========= -->
 
 
+<p align="center">
+  <a href="https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper"><img src="assets/badges/en/big-transit-project.svg" alt="Transit Desert Mapper project"></a>
+  <a href="app/app.py"><img src="assets/badges/en/big-streamlit-app.svg" alt="Streamlit app"></a>
+  <a href="bundle/"><img src="assets/badges/en/big-data-bundle.svg" alt="Data bundle"></a>
+  <a href="docs/product.md"><img src="assets/badges/en/big-product-notes.svg" alt="Product notes"></a>
+</p>
 
 
 
