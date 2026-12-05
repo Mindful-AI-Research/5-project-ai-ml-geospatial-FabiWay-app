@@ -5,18 +5,21 @@
 <br><br><br><br><br><br>
 
 
+
+
 <p align="center"><img src="assets/brand/fabiway-seal-indigo.svg" alt="FabiWay seal" width="260"></p>
 
-<br><br>
-
-<p align="center">
-   <img src="https://github.com/user-attachments/assets/bb08ef35-a186-435b-ae8e-6c81598d2b14" />
-
 <br><br><br>
 
-<p align="center"><img src="assets/brand/divider.svg" alt="" width="640"></p>
+<p align="center"><img src="assets/brand/title-fabiway-indigo.pt-BR.svg" alt="FabiWay" width="640"></p>
 
-<br><br><br>
+
+
+<br><br><br><br>
+
+<p align="center"><img src="assets/brand/divider.svg" alt="" width="940"></p>
+
+<br><br><br><br>
 
 
 ### <p align="center">Read-only viewer of the São Paulo Transit Desert Mapper outputs: bus-access inequality by census sector (IBGE Census 2022 × SPTrans GTFS).</p>
@@ -25,7 +28,7 @@
 
 <br><br>
 
-<p align="center"> <img src="assets/brand/divider.svg" alt="" width="640"></p>
+<p align="center"> <img src="assets/brand/divider.svg" alt="" width="940"></p>
 
 <br><br>
 <!-- ======================================= Start Title ======================================= -->
