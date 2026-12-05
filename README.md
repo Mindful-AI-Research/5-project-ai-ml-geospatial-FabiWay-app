@@ -9,7 +9,7 @@
 
 <br>
 
-<p align="center"><img src="assets/brand/title-fabiway-indigo.svg" alt="FabiWay" width="720"></p>
+<p align="center"><img src="assets/brand/divider.svg" alt="" width="640"></p>
 
 <br><br><br>
 
@@ -20,7 +20,7 @@
 
 <br><br>
 
-<p align="center"><img src="assets/brand/divider.svg" alt="" width="640"></p>
+<p align="center"> <img src="assets/brand/divider.svg" alt="" width="640"></p>
 
 <br><br>
 <!-- ======================================= Start Title ======================================= -->
@@ -39,9 +39,9 @@
 
 <br><br>
 
-<p align="center"><img src="assets/brand/divider.svg" alt="" width="640"></p>
+<p align="center"> <img width="880" height="12" alt="divider-aligned" src="https://github.com/user-attachments/assets/f0a154d2-3e22-4d4f-ab54-6093d9063795" />
 
-<br><br>
+<br><br><br><br>
 <!-- ========= END TEASER ========= -->
 
 
@@ -52,12 +52,12 @@
   <a href="docs/product.md"><img src="assets/badges/en/big-product-notes.svg" alt="Product notes"></a>
 </p>
 
-<br>
+<br><br><br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+<p align="center"> <img width="880" height="12" alt="divider-aligned" src="https://github.com/user-attachments/assets/f0a154d2-3e22-4d4f-ab54-6093d9063795" />
 
 
-<br><br>
+<br><br><br><br>
 <!-- ========= END TEASER ========= -->
 
 
@@ -91,16 +91,11 @@
 **Author:** [Fabiana ⚡️ Campanari]() 
 
 
-<br><br>
-
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
-
-<br><br><br>
 <!-- ======================================= SZEnd Institutional INFO ===========================================  -->
 
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+<img width="880" height="12" alt="divider-aligned" src="https://github.com/user-attachments/assets/f0a154d2-3e22-4d4f-ab54-6093d9063795" />
 
 <br><br><br>
 
