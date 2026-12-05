@@ -11,7 +11,7 @@
 
 <br><br><br>
 
-<p align="center"><img src="assets/brand/title-fabiway-indigo.pt-BR.svg" alt="FabiWay" width="640"></p>
+<p align="center"><img src="assets/brand/title-fabiway-indigo.pt-BR.svg" alt="FabiWay" width="840"></p>
 
 
 
