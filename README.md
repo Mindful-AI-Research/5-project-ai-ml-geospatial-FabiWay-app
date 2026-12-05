@@ -7,7 +7,12 @@
 
 <p align="center"><img src="assets/brand/fabiway-seal-indigo.svg" alt="FabiWay seal" width="260"></p>
 
-<br>
+<br><br>
+
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/bb08ef35-a186-435b-ae8e-6c81598d2b14" />
+
+<br><br><br>
 
 <p align="center"><img src="assets/brand/divider.svg" alt="" width="640"></p>
 
