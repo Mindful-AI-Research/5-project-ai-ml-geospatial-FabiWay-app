@@ -52,12 +52,109 @@
   <a href="docs/product.md"><img src="assets/badges/en/big-product-notes.svg" alt="Product notes"></a>
 </p>
 
+<br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
+
+<br><br>
+<!-- ========= END TEASER ========= -->
+
+
+<!-- ♡ Sponsor ····· ॐ Mindful AI -->
+<p align="center">
+  <a href="https://github.com/sponsors/Mindful-AI-Research">
+    <img
+      src="https://img.shields.io/badge/Sponsor-%E0%A5%90%20%E2%8B%86%20Mindful%20AI%20%E2%8B%86%20Research%20%26%20Consulting%20%F0%96%A4%90%20%E2%8B%86-3A424C?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=07111F"
+      alt="Sponsor ॐ ⋆ Mindful AI ⋆ Research & Consulting 𖤐 ⋆"
+      height="36"
+    >
+</p>
+
+<br><br>    
+<!-- ========= END SPONSOR BADGE ========= -->
+
+<!-- =========  START PUC HEADER GIF ========= -->
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/791a69e2-d09a-429f-9257-f6667fff5c04 ">
+ </p>
+
+<br><br>
+<!-- =========  END PUC HEADER GIF ========= -->
+<!-- ======================================= Start nstitucional INFOR ===========================================  -->
+[**Institution:**]() Pontifical Catholic University of São Paulo (PUC-SP)  <br>
+[**School:**]() FACEI — Computer Science Department  <br>
+[**Course:**]() BSc in Human-Centered AI & Data Science •  6th Semester • 2026 <br>
+[**Disciplina**]() Data Science  & AI / Machine Learning — Model Evaluation, Benchmarking & Selection  <br>
+[**Extensionist Projects:**]() Social projects with open-source software for community support <br>
+**Professor:** [✨ Giovani Giulio Tristão Thibes Vieira](https://www.linkedin.com/in/giovanigttvieira/) <br>
+**Author:** [Fabiana ⚡️ Campanari]() 
+
+
+<br><br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
+<br><br><br>
+<!-- ======================================= SZEnd Institutional INFO ===========================================  -->
+
+<br><br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
+<br><br><br>
+
+
+<!-- ======================================= SZEnd Institutional INFO ===========================================  
+
+
+<p align="center">
+  <a href="https://github.com/Mindful-AI-Research/5-project-ai-ml-geospatial-FabiWay-app"><img src="assets/badges/en/big-streamlit-app.svg" alt="Streamlit app: read-only prototype, runs locally"></a>
+  <a href="presentation/index.html"><img src="assets/badges/en/big-html-presentation.svg" alt="HTML presentation: 15 slides, Insight panel, EN/PT, offline"></a>
+  <a href="report/"><img src="assets/badges/en/big-pdf-report.svg" alt="PDF technical report: 3 pages, EN and PT"></a>
+  <a href="src/transit_deserts/map_export.py"><img src="assets/badges/en/big-interactive-map.svg" alt="Interactive map: MapLibre GL JS, one offline HTML file"></a>
+  <a href="docs/data-validation.md"><img src="assets/badges/en/big-data-validation.svg" alt="Data validation record"></a>
+</p>
+
+
+<br><br>
+
+<p align="center"><img src="assets/brand/divider.svg" alt="" width="640"></p>
+
+<br><br><br> -->
 
 
 
 
 
 
+<!-- ========= START MAIN REPO / Projects REFERENCES ========= -->
+> [!TIP]
+>
+> This repository is part of the main ecosystem:
+>
+> ## 🎯 Data Science & AI/ML ✦ Model Evaluation, Benchmarking & Selection  ✦ Research & Consulting Hub
+>
+> Explore the complete collection of projects, notebooks, research materials, analyses and interactive applications available in the central repository:
+>
+> 🔗 **[Data Science & AI/ML-Model Evaluation, Benchmarking & Selection Research & Consulting - Hub](https://github.com/Mindful-AI-Research/1-ai-ml-model-evaluation-benchmarking-selection-consulting)**
+> <br>
+>
+> #
+>
+> <br>
+> ###  Related Project in this Series:
+>
+> 🔗 **[Project 1 ·Cross-validation, nested CV, grid/random search and AutoML](https://github.com/Mindful-AI-Research/2-ai-ml-model-validation-and-hyperparameter-optimization)**
+>
+> A research repository on ML model evaluation, benchmarking, hyperparameter tuning, and leakage-safe validation.
+> #
+>
+> ###  Related Project in this Series:
+>
+> 🔗 **[Project 3 · FabiWay app]((https://github.com/Mindful-AI-Research/5-project-ai-ml-geospatial-FabiWay-app)
+>
+> Read-only viewer of the São Paulo Transit Desert Mapper outputs: bus-access inequality by census sector (IBGE Census 2022 × SPTrans GTFS).
 
 
 
