@@ -1144,7 +1144,7 @@ return maplibregl$1;
 })();
 </script>
 <script>(function(){
-  if(matchMedia('(pointer:coarse)').matches||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  if(matchMedia('(pointer:coarse)').matches)return;var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
   var ship=document.createElement('div');ship.id='fship';ship.setAttribute('aria-hidden','true');
   ship.innerHTML='<svg viewBox="0 0 44 28"><ellipse cx="22" cy="19" rx="20" ry="6.5" fill="#cfd6ff"/><ellipse cx="22" cy="21" rx="14" ry="3.6" fill="#8d97e8"/><path d="M12.5 15.5a9.5 9.5 0 0 1 19 0z" fill="#2dd4bf" fill-opacity=".9"/><path d="M15.5 13.2a7 5.6 0 0 1 6-4" stroke="#fff" stroke-opacity=".7" stroke-width="1.2" fill="none" stroke-linecap="round"/><circle cx="9" cy="19.4" r="1.5" fill="#c6f432"/><circle cx="22" cy="21.6" r="1.6" fill="#c6f432"/><circle cx="35" cy="19.4" r="1.5" fill="#c6f432"/></svg>';
   var beam=document.createElement('div');beam.id='fbeam';beam.setAttribute('aria-hidden','true');
@@ -1158,9 +1158,9 @@ return maplibregl$1;
       r=target.getBoundingClientRect(); dir=r.top>64?'down':'up';
       tx=r.left+r.width/2; ty=dir==='down'?r.top-34:r.bottom+34;
     }else{tx=mx+22;ty=my+24}
-    ty+=Math.sin((now-t0)/420)*2.2;
-    var px=x; x+=(tx-x)*.2; y+=(ty-y)*.2;
-    tilt+=(clamp((x-px)*2.4,-20,20)-tilt)*.25;
+    if(!calm)ty+=Math.sin((now-t0)/420)*2.2;
+    var px=x; if(calm){x=tx;y=ty;tilt=0;ship.style.opacity=r?'':'0'}else{x+=(tx-x)*.2; y+=(ty-y)*.2;
+    tilt+=(clamp((x-px)*2.4,-20,20)-tilt)*.25}
     ship.style.transform='translate('+(x-22)+'px,'+(y-14)+'px) rotate('+tilt+'deg)';
     if(r){
       var bw=clamp(r.width*.8,40,170),bx=r.left+r.width/2-bw/2,top,h;
@@ -1181,7 +1181,7 @@ return maplibregl$1;
   document.addEventListener('mouseleave',function(){vis=false;ship.classList.remove('on');beam.className=''});
   document.addEventListener('hl:show',function(e){target=e.detail});
   document.addEventListener('hl:hide',function(){target=null});
-  document.addEventListener('click',function(){ship.classList.remove('pulse');void ship.offsetWidth;ship.classList.add('pulse')},true);
+  document.addEventListener('click',function(){if(calm)return;ship.classList.remove('pulse');void ship.offsetWidth;ship.classList.add('pulse')},true);
 })();
 </script>
 </body>
