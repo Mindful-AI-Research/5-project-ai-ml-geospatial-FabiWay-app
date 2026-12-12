@@ -170,7 +170,7 @@
 >
 > ###  Related Project in this Series:
 >
-> 🔗 [Project 2 · FabiWay app](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper/edit/main/README.md)
+> 🔗 [Project 2 · Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper/edit/main/README.md)
 >
 >  A CRISP-DM project analyzing bus-access inequality in São Paulo using IBGE Census 2022 and SPTrans GTFS  and GeoSampa data, with the São Paulo Transit Desert Mapper and FabiWay app prototype.
 
