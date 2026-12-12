@@ -5,6 +5,7 @@
 
 <br><br><br><br><br><br>
 
+<!-- ======================================= Start Title ======================================= -->
 
 <p align="center"><img src="assets/brand/fabiway-seal-indigo.svg" alt="FabiWay seal" width="260"></p>
 
@@ -12,34 +13,21 @@
 
 <p align="center"><img src="assets/brand/title-fabiway-indigo.pt-BR.svg" alt="FabiWay" width="840"></p>
 
-<br><br><br><br>
+<br><br>
 
 ### <p align="center">Read-only viewer of the São Paulo Transit Desert Mapper outputs: bus-access inequality by census sector (IBGE Census 2022 × SPTrans GTFS).</p>
 
 <br>
 
 ###### <p align="center"><em>FabiWay: Because the Sky is the Limit</em></p>
+<!-- ======================================= end Title ======================================= -->
+
 
 <br><br>
 
 <p align="center"><img src="assets/brand/divider.svg" alt="" width="940"></p>
 
 <br><br>
-
-
-> [!NOTE]
-> 
-> **Part of one project, two repositories.** This repository **FabiWay App** is the read-only viewer and product layer of the São Paulo Transit Desert Mapper. <br>
->
-> The analysis, data pipeline (IBGE Census 2022 × SPTrans GTFS), rule-based index and spatial-CV benchmark live in **[Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper)**.
-
-<br><br>
-
-<p align="center"> <img src="assets/brand/divider.svg" alt="" width="940"></p>
-
-<br><br>
-<!-- ======================================= Start Title ======================================= -->
-
 
 <!-- ========= START TEASER ========= -->
 ###### <p align="center"><em>The map says it's close. The sidewalk disagrees.</em></p>
@@ -52,20 +40,42 @@
 
 ### <p align="center">⚡</p>
 
+<!-- ========= END TEASER ========= -->
+
 <br><br>
+
 
 <p align="center"> <img width="880" height="12" alt="divider-aligned" src="https://github.com/user-attachments/assets/f0a154d2-3e22-4d4f-ab54-6093d9063795" />
 
 <br><br><br><br>
-<!-- ========= END TEASER ========= -->
 
 
+<!-- ======================================= Start Note ======================================= -->
+> [!NOTE]
+> 
+> **Part of one project, two repositories.** This repository **FabiWay App** is the read-only viewer and product layer of the São Paulo Transit Desert Mapper. <br>
+>
+> The analysis, data pipeline (IBGE Census 2022 × SPTrans GTFS), rule-based index and spatial-CV benchmark live in **[Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper)**.
+<!-- ===================== End Note ======================================= -->
+
+<br><br><br><br>
+
+<p align="center"> <img src="assets/brand/divider.svg" alt="" width="940"></p>
+
+<br><br><br><br>
+
+
+
+<!-- ======================================= Start badges ======================================= -->
 <p align="center">
   <a href="https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper"><img src="assets/badges/en/big-transit-project.svg" alt="Transit Desert Mapper project"></a>
   <a href="app/app.py"><img src="assets/badges/en/big-streamlit-app.svg" alt="Streamlit app"></a>
   <a href="bundle/"><img src="assets/badges/en/big-data-bundle.svg" alt="Data bundle"></a>
   <a href="docs/product.md"><img src="assets/badges/en/big-product-notes.svg" alt="Product notes"></a>
 </p>
+<!-- ======================================End badges ======================================= -->
+
+
 
 <br><br><br><br>
 
@@ -73,10 +83,9 @@
 
 
 <br><br><br><br>
-<!-- ========= END TEASER ========= -->
 
 
-<!-- ♡ Sponsor ····· ॐ Mindful AI -->
+<!-- =========Star SPONSOR BADGE ========= -->
 <p align="center">
   <a href="https://github.com/sponsors/Mindful-AI-Research">
     <img
@@ -93,10 +102,11 @@
 <p align="center">
    <img src="https://github.com/user-attachments/assets/791a69e2-d09a-429f-9257-f6667fff5c04 ">
  </p>
+<!-- =========  END PUC HEADER GIF ========= -->
 
 <br><br>
-<!-- =========  END PUC HEADER GIF ========= -->
-<!-- ======================================= Start nstitucional INFOR ===========================================  -->
+
+<!-- ======================================= Start ZInstitucional INFOR ===========================================  -->
 [**Institution:**]() Pontifical Catholic University of São Paulo (PUC-SP)  <br>
 [**School:**]() FACEI — Computer Science Department  <br>
 [**Course:**]() BSc in Human-Centered AI & Data Science •  6th Semester • 2026 <br>
@@ -104,9 +114,7 @@
 [**Extensionist Projects:**]() Social projects with open-source software for community support <br>
 **Professor:** [✨ Giovani Giulio Tristão Thibes Vieira](https://www.linkedin.com/in/giovanigttvieira/) <br>
 **Author:** [Fabiana ⚡️ Campanari]() 
-
-
-<!-- ======================================= SZEnd Institutional INFO ===========================================  -->
+<!-- ======================================= End Institutional INFO ===========================================  -->
 
 <br><br>
 
