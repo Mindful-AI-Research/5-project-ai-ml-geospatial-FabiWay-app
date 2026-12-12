@@ -5,26 +5,29 @@
 <br><br><br><br><br><br>
 
 
-
-
 <p align="center"><img src="assets/brand/fabiway-seal-indigo.svg" alt="FabiWay seal" width="260"></p>
 
 <br><br><br>
 
 <p align="center"><img src="assets/brand/title-fabiway-indigo.pt-BR.svg" alt="FabiWay" width="840"></p>
 
-
-
 <br><br><br><br>
-
-<p align="center"><img src="assets/brand/divider.svg" alt="" width="940"></p>
-
-<br><br><br><br>
-
 
 ### <p align="center">Read-only viewer of the São Paulo Transit Desert Mapper outputs: bus-access inequality by census sector (IBGE Census 2022 × SPTrans GTFS).</p>
 
+<br>
+
 ###### <p align="center"><em>FabiWay: Because the Sky is the Limit</em></p>
+
+<br><br>
+
+<p align="center"><img src="assets/brand/divider.svg" alt="" width="940"></p>
+
+<br><br>
+
+
+> [!NOTE]
+> 🇬🇧 **Part of one project, two repositories.** This repository (**#5 · FabiWay App**) is the read-only viewer and product layer of the São Paulo Transit Desert Mapper. The analysis, data pipeline (IBGE Census 2022 × SPTrans GTFS), rule-based index and spatial-CV benchmark live in **[Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper)**.
 
 <br><br>
 
