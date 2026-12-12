@@ -27,7 +27,10 @@
 
 
 > [!NOTE]
-> 🇬🇧 **Part of one project, two repositories.** This repository (**#5 · FabiWay App**) is the read-only viewer and product layer of the São Paulo Transit Desert Mapper. The analysis, data pipeline (IBGE Census 2022 × SPTrans GTFS), rule-based index and spatial-CV benchmark live in **[Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper)**.
+> 
+> **Part of one project, two repositories.** This repository **FabiWay App** is the read-only viewer and product layer of the São Paulo Transit Desert Mapper. <br>
+>
+> The analysis, data pipeline (IBGE Census 2022 × SPTrans GTFS), rule-based index and spatial-CV benchmark live in **[Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper)**.
 
 <br><br>
 
