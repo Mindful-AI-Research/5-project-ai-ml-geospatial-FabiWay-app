@@ -1,0 +1,117 @@
+<!--START  🇧🇷Portuguese LANGUAGE BUTTON  -->
+\[**[🇧🇷 Português](README.pt_BR.md)**\] \[[🇬🇧 English](README.md)\]
+<!--END 🇧🇷 Portuguese LANGUAGE BUTTON  -->
+
+
+<br><br><br><br><br><br>
+
+<!-- ======================================= Start Title ======================================= -->
+<p align="center"><img src="assets/brand/fabiway-seal-indigo.svg" alt="FabiWay seal" width="260"></p>
+
+<br><br><br>
+
+<p align="center"><img src="assets/brand/title-fabiway-indigo.pt-BR.svg" alt="FabiWay" width="840"></p>
+
+<br><br><br><br>
+
+### <p align="center">Read-only viewer of the São Paulo Transit Desert Mapper outputs: bus-access inequality by census sector (IBGE Census 2022 × SPTrans GTFS).</p>
+
+<br>
+
+###### <p align="center"><em>FabiWay: Because the Sky is the Limit</em></p>
+<!-- ======================================= end Title ======================================= -->
+
+<br><br>
+
+<p align="center"><img src="assets/brand/divider.svg" alt="" width="940"></p>
+
+<br><br>
+
+<!-- ======================================= Start Note ======================================= -->
+> [!NOTE]
+> 
+> **Um projeto, dois repositórios.** Este repositório, **FabiWay App**, é a camada de produto e visualização (somente leitura) do São Paulo Transit Desert Mapper. <br>
+>
+> A análise, o pipeline de dados (Censo IBGE 2022 × GTFS SPTrans), o índice baseado em regras e o benchmark com validação cruzada espacial estão no **[Transit Desert Mapper](https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper)**.
+<!-- ======================================= End Note ======================================= -->
+
+<br><br>
+
+<p align="center"> <img src="assets/brand/divider.svg" alt="" width="940"></p>
+
+<br><br>
+
+
+
+<!-- ========= START TEASER ========= -->
+###### <p align="center"><em>The map says it's close. The sidewalk disagrees.</em></p>
+
+###### <p align="center">The distance is measured in a straight line. Real life, not so much...</p>
+
+###### <p align="center">Good news! Your bus stop is only 500 meters away.</p>
+
+###### <p align="center"> <em>Uphill, no sidewalk, and plenty of obstacles. But technically, it's close.</em> 🙃 </p>
+
+### <p align="center">⚡</p>
+
+<br><br>
+
+<p align="center"> <img width="880" height="12" alt="divider-aligned" src="https://github.com/user-attachments/assets/f0a154d2-3e22-4d4f-ab54-6093d9063795" />
+
+<br><br><br><br>
+<!-- ========= END TEASER ========= -->
+
+
+<p align="center">
+  <a href="https://github.com/Mindful-AI-Research/4-project-ai-ml-geospatial-transit-desert-mapper"><img src="assets/badges/en/big-transit-project.svg" alt="Transit Desert Mapper project"></a>
+  <a href="app/app.py"><img src="assets/badges/en/big-streamlit-app.svg" alt="Streamlit app"></a>
+  <a href="bundle/"><img src="assets/badges/en/big-data-bundle.svg" alt="Data bundle"></a>
+  <a href="docs/product.md"><img src="assets/badges/en/big-product-notes.svg" alt="Product notes"></a>
+</p>
+
+<br><br><br><br>
+
+<p align="center"> <img width="880" height="12" alt="divider-aligned" src="https://github.com/user-attachments/assets/f0a154d2-3e22-4d4f-ab54-6093d9063795" />
+
+
+<br><br><br><br>
+<!-- ========= END TEASER ========= -->
+
+
+<!-- ♡ Sponsor ····· ॐ Mindful AI -->
+<p align="center">
+  <a href="https://github.com/sponsors/Mindful-AI-Research">
+    <img
+      src="https://img.shields.io/badge/Sponsor-%E0%A5%90%20%E2%8B%86%20Mindful%20AI%20%E2%8B%86%20Research%20%26%20Consulting%20%F0%96%A4%90%20%E2%8B%86-3A424C?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=07111F"
+      alt="Sponsor ॐ ⋆ Mindful AI ⋆ Research & Consulting 𖤐 ⋆"
+      height="36"
+    >
+</p>
+
+<br><br>    
+<!-- ========= END SPONSOR BADGE ========= -->
+
+<!-- =========  START PUC HEADER GIF ========= -->
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/791a69e2-d09a-429f-9257-f6667fff5c04 ">
+ </p>
+
+<br><br>
+<!-- =========  END PUC HEADER GIF ========= -->
+<!-- ======================================= Start nstitucional INFOR ===========================================  -->
+[**Institution:**]() Pontifical Catholic University of São Paulo (PUC-SP)  <br>
+[**School:**]() FACEI — Computer Science Department  <br>
+[**Course:**]() BSc in Human-Centered AI & Data Science •  6th Semester • 2026 <br>
+[**Disciplina**]() Data Science  & AI / Machine Learning — Model Evaluation, Benchmarking & Selection  <br>
+[**Extensionist Projects:**]() Social projects with open-source software for community support <br>
+**Professor:** [✨ Giovani Giulio Tristão Thibes Vieira](https://www.linkedin.com/in/giovanigttvieira/) <br>
+**Author:** [Fabiana ⚡️ Campanari]() 
+
+
+<!-- ======================================= SZEnd Institutional INFO ===========================================  -->
+
+<br><br>
+
+<img width="880" height="12" alt="divider-aligned" src="https://github.com/user-attachments/assets/f0a154d2-3e22-4d4f-ab54-6093d9063795" />
+
+<br><br><br>
