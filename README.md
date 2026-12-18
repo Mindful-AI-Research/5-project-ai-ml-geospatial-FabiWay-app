@@ -11,9 +11,10 @@
 
 <br><br><br>
 
-<p align="center"><img src="assets/brand/title-fabiway-indigo.pt-BR.svg" alt="FabiWay" width="840"></p>
 
-<br><br>
+<p align="center"><img src="https://github.com/user-attachments/assets/1f0db464-bf04-4284-bacd-f9cb3cb18d24" alt="FabiWay" width="840"></p>
+
+<br><br><br>
 
 ### <p align="center">Read-only viewer of the São Paulo Transit Desert Mapper outputs: bus-access inequality by census sector (IBGE Census 2022 × SPTrans GTFS).</p>
 
