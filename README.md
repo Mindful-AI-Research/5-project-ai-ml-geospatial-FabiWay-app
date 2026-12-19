@@ -141,10 +141,6 @@
 <br><br><br> -->
 
 
-
-
-
-
 <!-- ========= START MAIN REPO / Projects REFERENCES ========= -->
 > [!TIP]
 >
@@ -174,11 +170,12 @@
 >  A CRISP-DM project analyzing bus-access inequality in São Paulo using IBGE Census 2022 and SPTrans GTFS  and GeoSampa data, with the São Paulo Transit Desert Mapper and FabiWay app prototype.
 
 
+<br><br>
 
+https://github.com/user-attachments/assets/5178cd52-7bc1-4b8d-935e-df8ea11d5bb4
+  
 
-
-
-
+<br><br>
 
 
 
