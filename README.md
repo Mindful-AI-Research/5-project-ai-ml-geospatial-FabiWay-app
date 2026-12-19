@@ -256,7 +256,7 @@
 
 <br>
 
-### <p align="center"> <img src="https://github.com/user-attachments/assets/517fc573-7607-4c5d-82a7-38383cc0537d" />
+<img width="480" height="216" alt="eyes_fabiway_gradient" src="https://github.com/user-attachments/assets/994e0304-0fc5-4016-bf40-00448f8afcce" />
 
 
 <br><br>
