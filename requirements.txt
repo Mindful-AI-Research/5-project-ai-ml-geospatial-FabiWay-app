@@ -19,7 +19,7 @@
 ########################
 # Web App & APIs
 ########################
-streamlit>=1.68.0
+streamlit>=1.69.0
 requests>=2.34.2
 folium>=0.20.0
 streamlit-folium>=0.28.1
